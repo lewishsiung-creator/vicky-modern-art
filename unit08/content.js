@@ -82,17 +82,16 @@ const GLOSSARY = {
 
 const SECTIONS = [
   { title: '1 · The Question',      zh: '本單元提問',     start: 0 },
-  { title: '2 · Land Art',          zh: '地景藝術',     start: 4 },
-  { title: '3 · Smithson',          zh: '史密森',       start: 6 },
-  { title: '4 · Christo to Long',   zh: '克里斯多到隆恩', start: 11 },
-  { title: '5 · Rivers and Tides',  zh: '河流與潮汐',   start: 24 },
-  { title: '6 · Arte Povera',       zh: '貧窮藝術',     start: 26 },
-  { title: '7 · The Merz rooms',    zh: '梅茲的空間',   start: 32 },
-  { title: '8 · Wrap-Up & Quiz',    zh: '總結與測驗',   start: 42 }
+  { title: '2 · Land Art',          zh: '地景藝術',     start: 5 },
+  { title: '3 · Smithson',          zh: '史密森',       start: 7 },
+  { title: '4 · Christo to Long',   zh: '克里斯多到隆恩', start: 12 },
+  { title: '5 · Rivers and Tides',  zh: '河流與潮汐',   start: 25 },
+  { title: '6 · Arte Povera',       zh: '貧窮藝術',     start: 27 },
+  { title: '7 · The Merz rooms',    zh: '梅茲的空間',   start: 33 },
+  { title: '8 · Wrap-Up & Quiz',    zh: '總結與測驗',   start: 43 }
 ];
 
 const SLIDES = [
-
 /* ===== PART 1 — THE QUESTION ===== */
 {
   type: 'title',
@@ -102,7 +101,7 @@ const SLIDES = [
   notes: [
     'Five minutes for review and framing.',
     'The guiding question, and write it on the board: if a museum is what makes something count as art, what happens when the artist simply leaves?',
-    'HOOK, from her lesson plan: put Spiral Jetty beside a Duchamp readymade in a glass case. Both refuse the museum — one by walking into it, one by walking out.'
+    'HOOK, from her lesson plan: Spiral Jetty beside a Duchamp readymade. Both refuse the museum — one by walking into it, one by walking out. The table on page 5 lays it out.'
   ]
 },
 {
@@ -139,7 +138,38 @@ const SLIDES = [
   sub: 'Leave the building. Or stay, and change what it can hold.',
   notes: ['One beat, then Land Art.']
 },
-
+/* The hook made visible: the Unit 4 readymade set against this unit’s
+   Spiral Jetty. Both refuse the museum — in opposite directions. */
+{
+  type: 'twocol',
+  title: 'Duchamp and Smithson',
+  left: {
+    head: 'Marcel Duchamp',
+    zh: '杜象',
+    lead: 'Brought the work <b>INTO</b> the museum.',
+    items: [
+      '<b>The action</b> — submitted it to an exhibition, signed it, gave it a title.',
+      '<b>Toward the museum</b> — <b>depends on</b> the institution, and tests it.',
+      '<b>Core argument</b> — the institution decides whether it is art. This is Danto’s “Artworld”, from Unit 4.'
+    ]
+  },
+  right: {
+    head: 'Robert Smithson',
+    zh: '羅伯特・史密森',
+    lead: 'Left the work <b>OUT</b> in the real landscape.',
+    items: [
+      '<b>The action</b> — built at the Great Salt Lake, never brought into a museum.',
+      '<b>Toward the museum</b> — <b>rejects</b> and escapes the institution.',
+      '<b>Core argument</b> — art can exist entirely outside the institution. That is {{site}} and {{nonsite}}, two slides from now.'
+    ]
+  },
+  notes: [
+    'This is the hook. One click puts Duchamp up, the second puts Smithson beside him.',
+    'Read the three rows across, not down each column: same action, same relationship, same argument — opposite answers every time.',
+    'Duchamp walked INTO the building to prove the building decides. Smithson walked OUT to prove it does not.',
+    'Do not explain Site and Nonsite yet. Name them, and let the slide after Spiral Jetty do the work.'
+  ]
+},
 /* ===== PART 2 — LAND ART ===== */
 {
   type: 'section',
@@ -165,7 +195,6 @@ const SLIDES = [
     'And that inaccessibility is deliberate — it is what makes them unsellable.'
   ]
 },
-
 /* ===== PART 3 — SMITHSON ===== */
 {
   type: 'bullets',
@@ -277,7 +306,6 @@ const SLIDES = [
     'This is Quiz Question 1, and the first discussion question. Now that Spiral Jetty is known to almost everyone only through photographs — has it become its own Nonsite?'
   ]
 },
-
 /* ===== PART 4 — CHRISTO TO LONG ===== */
 {
   type: 'bullets',
@@ -540,7 +568,6 @@ const SLIDES = [
     'Do not resolve it — Arte Povera gives the opposite answer after the break.'
   ]
 },
-
 /* ===== PART 5 — RIVERS AND TIDES ===== */
 {
   type: 'section',
@@ -581,7 +608,6 @@ const SLIDES = [
     'Say the sentence slowly. It is the cleanest summary of the whole session.'
   ]
 },
-
 /* ===== PART 6 — ARTE POVERA ===== */
 {
   type: 'bullets',
@@ -676,7 +702,6 @@ const SLIDES = [
     'A student may raise the ethics of using live animals. That is a fair question; let it be asked, and note it was restaged in 2015 with veterinary oversight.'
   ]
 },
-
 /* ===== PART 7 — THE MERZ ROOMS ===== */
 {
   type: 'artwork',
@@ -853,7 +878,6 @@ const SLIDES = [
     'Both are ways of putting the real world inside the white box, rather than leaving it.'
   ]
 },
-
 /* ===== PART 8 — WRAP-UP AND QUIZ ===== */
 {
   type: 'twocol',
@@ -915,27 +939,6 @@ const SLIDES = [
     'These are the three questions from the lesson plan, simplified for A2.',
     'Question 1 is the strongest and has been building since the first Smithson slide.',
     'Question 2 is the one that ties the two halves of today together. Use it if you only have time for one.'
-  ]
-},
-{
-  type: 'activity',
-  oneClick: true,
-  title: 'Short presentations',
-  zh: '學生報告',
-  minutes: 6,
-  instructions: [
-    'Three students today. Six minutes each, TED-style.',
-    'One artist from the course list of 120.'
-  ],
-  questions: [
-    'Who was the artist? Where and when did they work?',
-    'One or two key artworks.',
-    'What concept, and what media?',
-    'Why does it matter today?'
-  ],
-  notes: [
-    'Twenty minutes: three students, six minutes each, plus changeover.',
-    'The timer is set to six minutes. Press Reset between speakers.'
   ]
 },
 {
@@ -1023,6 +1026,30 @@ const SLIDES = [
   title: 'Key terms',
   zh: '關鍵詞彙',
   terms: ['landart', 'entropy', 'site', 'nonsite', 'ephemeral', 'sitespecific', 'artepovera', 'poormaterials', 'igloo', 'fibonacci'],
-  notes: ['Tap any term to show it large, with the Chinese. Good for the last two minutes of class.']
+  notes: [
+    'Tap any term to show it large, with the Chinese. Two or three minutes.',
+    'This is not the end of the lesson — the student presentations follow and close the class.'
+  ]
+},
+{
+  type: 'activity',
+  oneClick: true,
+  title: 'Short presentations',
+  zh: '學生報告',
+  minutes: 6,
+  instructions: [
+    'Three students today. Six minutes each, TED-style.',
+    'One artist from the course list of 120.'
+  ],
+  questions: [
+    'Who was the artist? Where and when did they work?',
+    'One or two key artworks.',
+    'What concept, and what media?',
+    'Why does it matter today?'
+  ],
+  notes: [
+    'Twenty minutes: three students, six minutes each, plus changeover.',
+    'The timer is set to six minutes. Press Reset between speakers.'
+  ]
 }
 ];
