@@ -942,6 +942,16 @@ const SLIDES = [
   ]
 },
 {
+  type: 'end',
+  title: 'Key terms',
+  zh: '關鍵詞彙',
+  terms: ['landart', 'entropy', 'site', 'nonsite', 'ephemeral', 'sitespecific', 'artepovera', 'poormaterials', 'igloo', 'fibonacci'],
+  notes: [
+    'Tap any term to show it large, with the Chinese. Two or three minutes.',
+    'This is the revision slide before the quiz, not the end of the lesson — the quiz follows, and the student presentations close the class.'
+  ]
+},
+{
   type: 'section',
   title: 'Art Quiz',
   zh: '藝術測驗',
@@ -1019,16 +1029,6 @@ const SLIDES = [
   notes: [
     'Answer: C.',
     'Close by naming the third escape: Land Art left the building, Arte Povera rewrote it, and she simply never went in.'
-  ]
-},
-{
-  type: 'end',
-  title: 'Key terms',
-  zh: '關鍵詞彙',
-  terms: ['landart', 'entropy', 'site', 'nonsite', 'ephemeral', 'sitespecific', 'artepovera', 'poormaterials', 'igloo', 'fibonacci'],
-  notes: [
-    'Tap any term to show it large, with the Chinese. Two or three minutes.',
-    'This is not the end of the lesson — the student presentations follow and close the class.'
   ]
 },
 {

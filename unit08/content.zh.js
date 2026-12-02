@@ -547,5 +547,5 @@ window.ZH = {
  "Do not explain Site and Nonsite yet. Name them, and let the slide after Spiral Jetty do the work.": "先不要解釋場域與非場域。只要點出名稱，交給〈螺旋堤〉之後那一頁去處理。",
  "HOOK, from her lesson plan: Spiral Jetty beside a Duchamp readymade. Both refuse the museum — one by walking into it, one by walking out. The table on page 5 lays it out.": "開場鉤子，來自她的教案：把〈螺旋堤〉放在杜象的現成物旁邊。兩者都在拒絕美術館 — 一個是走進去，一個是走出來。第 5 頁的對照表把這件事攤開。",
  "Tap any term to show it large, with the Chinese. Two or three minutes.": "點任一個詞就會放大顯示，並附上中文。兩到三分鐘。",
- "This is not the end of the lesson — the student presentations follow and close the class.": "這還不是一堂課的結束 — 後面還有學生報告，由它收尾。"
+ "This is the revision slide before the quiz, not the end of the lesson — the quiz follows, and the student presentations close the class.": "這是測驗前的複習頁，不是下課——後面還有測驗，由學生報告收尾。"
 };
